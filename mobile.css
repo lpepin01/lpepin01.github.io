@@ -1,0 +1,38 @@
+body {
+    background-color: #FF5000;
+}
+
+#header ul {
+
+ list-style: none;
+
+ margin: 10px;
+
+ padding:0;
+
+}
+
+#header ul li a {
+
+ background-color: #FF9000;
+
+ border: 2px solid #000000;
+
+ color: #222222;
+
+ display: block;
+ 
+ width: 150px;
+
+ font-size: 17px;
+
+ font-weight: bold;
+
+ margin-bottom: -1px;
+
+ padding: 10px 10px;
+
+ text-decoration: none;
+
+}
+
